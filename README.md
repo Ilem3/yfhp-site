@@ -1,2 +1,2 @@
 # yfhp-site
-Site web de l'organisation Young Health Federation for Health Promotion
+Site web de l'organisation Young Federation for Health Promotion
